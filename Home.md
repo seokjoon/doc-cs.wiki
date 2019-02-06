@@ -1,7 +1,6 @@
 ## db
 
 ## lang.js.react
-* [book.velopert.md](https://github.com/seokjoon/doc-cs/blob/master/lang.js.react/book.velopert.md)
 * [react_in_laravel: 라라벨에서 리액트 사용하기](https://github.com/seokjoon/doc-cs/blob/master/lang.js.react/react_in_laravel.md)
 
 ## lang.php.laravel
